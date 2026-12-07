@@ -1,0 +1,8 @@
+.env
+.env.*
+node_modules
+dist/
+auto-imports.d.ts
+components.d.ts
+*.tar.gz
+!.env.example

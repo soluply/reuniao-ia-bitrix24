@@ -1,0 +1,28 @@
+{
+  "name": "reuniao-ia-bitrix24",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:web": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "mammoth": "^1.13.1"
+  },
+  "devDependencies": {
+    "@bitrix24/b24icons-vue": "^2.0.8",
+    "@bitrix24/b24ui-nuxt": "^2.15.0",
+    "@unhead/vue": "^3.5.5",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vueuse/core": "^15.1.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.1",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
+  }
+}
